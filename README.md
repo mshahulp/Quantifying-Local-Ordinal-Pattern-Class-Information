@@ -1,4 +1,4 @@
-Quantifying Local Ordinal-Pattern Class Information: An Information-Theoretic Audit of the UCR Time Series Archive
+## Quantifying Local Ordinal-Pattern Class Information: An Information-Theoretic Audit of the UCR Time Series Archive
 
 ## Contents
 - `code/ordinfo.py` core measure (ordinal patterns, three entropy estimators, surrogate and label-permutation tests)
