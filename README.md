@@ -19,9 +19,6 @@ Python 3, numpy 2.5.3, scipy, pandas, scikit-learn 1.9.1, sktime 1.3.0, numba 0.
 ## Data
 UCR archive (2018): https://www.cs.ucr.edu/~eamonn/time_series_data_2018/ (not redistributed here).
 
-## Licence and citation
-Code: MIT (see `LICENSE`). Result tables in `results/`: CC BY 4.0. See `CITATION.cff`. Archived version with DOI: [Zenodo DOI to add].
-
 ## Notes
 - Scripts expect the UCR archive in `data/ucr` and write to `results/`. `amplitude_test.py` writes to `fig/` (create the folder first).
 - Running the full pipeline takes many hours; the CSV files in `results/` are the outputs the manuscript uses, so figures can be rebuilt without rerunning anything.
